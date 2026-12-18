@@ -69,7 +69,7 @@ def summary(r, cache):
         'Notes-Link-Saver-Website':'Save study links by subject and search notes in a progressive web app.',
         'study_tracker':'Track study time by subject and compare weekly totals.'}
     desc = r['description'] or ''
-    default = fallback.get(name) or desc or (r['language'] or 'Software') + ' project'
+    default = fallback.get(name) or (desc if len(desc) <= 88 else '') or (r['language'] or 'Software') + ' project'
     if not TOKEN:
         return default
     try:
@@ -90,10 +90,7 @@ def summary(r, cache):
                       '<|im_start|>user\n' + source.replace('<|','') + '<|im_end|>\n<|im_start|>assistant\n')
             result = model()(prompt, temperature=0, max_tokens=50, stop=['<|im_end|>', '\n'])
             s = ' '.join(result['choices'][0]['text'].split())
-            if len(s)>88:
-                s = textwrap.shorten(s, width=87, placeholder='...')
-            if not 12 <= len(s) <= 88 or re.search(r'http|[<>@#*]',s):
-                print('::warning::Summary failed format check', name)
+            if not 12 <= len(s) <= 88 or s.endswith(('...', '…')) or re.search(r'http|[<>@#*]',s):
                 return default
             cache[key] = s
         return cache[key]
