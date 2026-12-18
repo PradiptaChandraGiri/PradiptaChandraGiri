@@ -20,9 +20,16 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: dashboard-cpu-ubuntu-py312-0.3.19
       - name: Install CPU inference engine
         continue-on-error: true
-        run: python -m pip install 'https://github.com/abetlen/llama-cpp-python/releases/download/v0.3.19/llama_cpp_python-0.3.19-cp312-cp312-linux_x86_64.whl#sha256=ca1b372a3f5b30dcd0a73179a33b0f675adbb805bc64f6f656f208a71ff631d4'
+        env:
+          CMAKE_ARGS: -DGGML_NATIVE=OFF -DGGML_CUDA=OFF -DGGML_BUILD_TESTS=OFF -DGGML_BUILD_EXAMPLES=OFF
+          CMAKE_BUILD_PARALLEL_LEVEL: '4'
+        run: python -m pip install llama-cpp-python==0.3.19
       - name: Rank public projects and summarize changes
         run: python3 scripts/dashboard.py
         env:
