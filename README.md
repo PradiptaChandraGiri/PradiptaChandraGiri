@@ -1,24 +1,16 @@
 <img src="assets/pradipta.svg" width="100%" alt="Pradipta Chandra Giri · Computer Science and Engineering · Machine learning and full-stack development">
 
-I’m a computer science student in India. I build tools that help students understand their study habits and connect with support. I work mostly in Python and TypeScript.
+I’m a computer science student in India building web apps and machine learning tools for student support.
 
 [LinkedIn](https://linkedin.com/in/pradipta-chandra-giri-035b88340) · [Email](mailto:giripradiptachandra@gmail.com) · Google Gemini Student Ambassador
 
 ## Selected projects
 
-### [SAHARA](https://github.com/PradiptaChandraGiri/SAHARA) · Student support platform
+<a href="https://github.com/PradiptaChandraGiri/SAHARA"><img src="assets/work-1.svg" width="100%" alt="SAHARA — Students check in online or via WhatsApp. Counselors track follow-ups in one dashboard. React   /   TypeScript   /   FastAPI"></a>
 
-How can a university follow up when a student asks for help? In SAHARA, students can check in through the web app or WhatsApp. Counselors can review assessments and track follow-ups in a dashboard.
+<a href="https://github.com/PradiptaChandraGiri/anxiety-level-prediction-ml"><img src="assets/work-2.svg" width="100%" alt="Student Anxiety Prediction — I compared three regression models using sleep, study time and other student data. Python   /   Random forest   /   NIT Rourkela"></a>
 
-I used React and TypeScript for the interface and FastAPI for the Python service. The system handles anxiety score estimation and academic dropout risk as separate modeling tasks.
-
-### [Student anxiety prediction](https://github.com/PradiptaChandraGiri/anxiety-level-prediction-ml) · Machine learning
-
-During summer training at NIT Rourkela, I explored how sleep, study time and other factors relate to student anxiety scores. I compared three regression models using mean absolute error and root mean squared error, then tuned a random forest and examined which features influenced its predictions.
-
-### [Smart Study Tracker](https://github.com/PradiptaChandraGiri/study_tracker) · Python and Flask
-
-I built this app for my Python course to see where my study time went each week. The app groups sessions by subject and date, charts weekly totals and suggests adjustments based on study patterns.
+<a href="https://github.com/PradiptaChandraGiri/study_tracker"><img src="assets/work-3.svg" width="100%" alt="Smart Study Tracker — I built a weekly view of study sessions to see how much time I spent on each subject. Python   /   Flask   /   JSON"></a>
 
 ## GitHub activity
 
