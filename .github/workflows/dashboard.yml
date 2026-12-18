@@ -15,9 +15,14 @@ jobs:
     timeout-minutes: 10
     permissions:
       contents: write
-      models: read
     steps:
       - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install CPU inference engine
+        continue-on-error: true
+        run: python -m pip install 'https://github.com/abetlen/llama-cpp-python/releases/download/v0.3.19/llama_cpp_python-0.3.19-cp312-cp312-linux_x86_64.whl#sha256=ca1b372a3f5b30dcd0a73179a33b0f675adbb805bc64f6f656f208a71ff631d4'
       - name: Rank public projects and summarize changes
         run: python3 scripts/dashboard.py
         env:
