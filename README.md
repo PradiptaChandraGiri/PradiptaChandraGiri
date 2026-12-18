@@ -20,9 +20,9 @@
 
 <img src="assets/header-work.svg" width="100%" alt="Featured projects">
 
-<a href="https://github.com/PradiptaChandraGiri/SAHARA"><img src="dashboard/project-0.svg" width="49%" alt="SAHARA — Student check-ins via web and WhatsApp with a counselor dashboard."></a> <a href="https://github.com/PradiptaChandraGiri/anxiety-level-prediction-ml"><img src="dashboard/project-1.svg" width="49%" alt="anxiety-level-prediction-ml — Comparing regression models for student anxiety scores at NIT Rourkela."></a>
+<a href="https://github.com/PradiptaChandraGiri/SAHARA"><img src="dashboard/project-0.svg" width="49%" alt="SAHARA — SAHARA is an AI-driven student mental wellbeing and academic early-warning platform..."></a> <a href="https://github.com/PradiptaChandraGiri/anxiety-level-prediction-ml"><img src="dashboard/project-1.svg" width="49%" alt="anxiety-level-prediction-ml — A Machine Learning project developed during my summer internship/training predicts..."></a>
 
-<a href="https://github.com/PradiptaChandraGiri/study_tracker"><img src="dashboard/project-2.svg" width="49%" alt="study_tracker — Track study time by subject and compare weekly totals."></a> <a href="https://github.com/PradiptaChandraGiri/Notes-Link-Saver-Website"><img src="dashboard/project-3.svg" width="49%" alt="Notes-Link-Saver-Website — Save study links by subject and search notes in a progressive web app."></a>
+<a href="https://github.com/PradiptaChandraGiri/study_tracker"><img src="dashboard/project-2.svg" width="49%" alt="study_tracker — Study tracker app allows users to track their studies and productivity."></a> <a href="https://github.com/PradiptaChandraGiri/Notes-Link-Saver-Website"><img src="dashboard/project-3.svg" width="49%" alt="Notes-Link-Saver-Website — Save study links by subject and search notes in a progressive web app."></a>
 
 [Browse all repositories](https://github.com/PradiptaChandraGiri?tab=repositories)
 
