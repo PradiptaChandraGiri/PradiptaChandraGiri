@@ -14,7 +14,7 @@
 
 <!-- dashboard -->
 
-<img src="dashboard/ranking.svg" width="100%" alt="Most pushed repositories by recorded pushes: love-calculator (87), SAHARA (75), Notes-Link-Saver-Website (15)">
+<img src="dashboard/ranking.svg" width="100%" alt="Most pushed repositories by recorded pushes: love-calculator (87), SAHARA (76), Notes-Link-Saver-Website (15)">
 
 <img src="dashboard/pushed_at.svg" width="49%" alt="Recently pushed: SAHARA, anxiety-level-prediction-ml, priv"> <img src="dashboard/created_at.svg" width="49%" alt="Newest projects: SAHARA, anxiety-level-prediction-ml, priv">
 
