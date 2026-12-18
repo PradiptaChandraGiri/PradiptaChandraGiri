@@ -1,37 +1,35 @@
-<p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Pradipta Chandra Giri. CSE student / AI &amp; machine learning / Full-stack development.">
-</p>
+<img src="assets/pradipta.svg" width="100%" alt="Pradipta Chandra Giri · Computer Science and Engineering · Machine learning and full-stack development">
 
-<p align="center">
-  <img src="assets/about.svg" width="100%" alt="I build software for students. I explore patterns in student data. I work with Python and TypeScript on projects like SAHARA. I’m interested in how student support teams can use data to reach out earlier. Right now: studying machine learning, cloud computing and web development.">
-</p>
+I’m a computer science student in India. I build tools that help students understand their study habits and connect with support. I work mostly in Python and TypeScript.
 
-<p align="center">
-  <a href="https://linkedin.com/in/pradipta-chandra-giri-035b88340"><img src="assets/link-1.svg" width="32%" alt="LinkedIn Pradipta Chandra Giri"></a>
-  <a href="https://instagram.com/itz_pradipta_2007"><img src="assets/link-2.svg" width="32%" alt="Instagram @itz_pradipta_2007"></a>
-  <a href="https://youtube.com/@mymusiclife892"><img src="assets/link-3.svg" width="32%" alt="YouTube @mymusiclife892"></a>
-</p>
+[LinkedIn](https://linkedin.com/in/pradipta-chandra-giri-035b88340) · [Email](mailto:giripradiptachandra@gmail.com) · Google Gemini Student Ambassador
 
-<p align="center">
-  <img src="assets/header-work.svg" width="100%" alt="Featured work">
-</p>
+## Selected projects
 
-<p align="center">
-  <a href="https://github.com/PradiptaChandraGiri/SAHARA"><img src="assets/project-1.svg" width="49%" alt="SAHARA: A student support app with risk assessments and a counselor dashboard."></a>
-  <a href="https://github.com/PradiptaChandraGiri/anxiety-level-prediction-ml"><img src="assets/project-2.svg" width="49%" alt="anxiety-level-prediction-ml: Explores links between student habits and anxiety scores."></a>
-</p>
+### [SAHARA](https://github.com/PradiptaChandraGiri/SAHARA) · Student support platform
 
-<p align="center">
-  <img src="assets/tools.svg" width="100%" alt="Tools I use: py, cpp, ts, js, react, nodejs, html, css, git, github">
-</p>
+How can a university follow up when a student asks for help? In SAHARA, students can check in through the web app or WhatsApp. Counselors can review assessments and track follow-ups in a dashboard.
 
-<p align="center">
-  <img src="profile/city-3d.svg" width="100%" alt="PradiptaChandraGiri's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
-</p>
+I used React and TypeScript for the interface and FastAPI for the Python service. The system handles anxiety score estimation and academic dropout risk as separate modeling tasks.
 
-<p align="center">
-  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of PradiptaChandraGiri's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
-</p>
+### [Student anxiety prediction](https://github.com/PradiptaChandraGiri/anxiety-level-prediction-ml) · Machine learning
+
+During summer training at NIT Rourkela, I explored how sleep, study time and other factors relate to student anxiety scores. I compared three regression models using mean absolute error and root mean squared error, then tuned a random forest and examined which features influenced its predictions.
+
+### [Smart Study Tracker](https://github.com/PradiptaChandraGiri/study_tracker) · Python and Flask
+
+I built this app for my Python course to see where my study time went each week. The app groups sessions by subject and date, charts weekly totals and suggests adjustments based on study patterns.
+
+## GitHub activity
+
+<img src="profile/city-3d.svg" width="100%" alt="My contributions over the past year, with commit, pull request and language statistics">
+
+<details>
+<summary>Animated contribution calendar</summary>
+
+<img src="profile/fish.svg" width="100%" alt="A fish collects dots on days without contributions">
+
+</details>
 
 <details>
 <summary>More links, tools, metrics and contribution snake</summary>
@@ -132,5 +130,3 @@
 <p align="center"><i>⭐️ From <a href="https://github.com/PradiptaChandraGiri">PradiptaChandraGiri</a> — thanks for stopping by!</i></p>
 
 </details>
-
-[Email me](mailto:giripradiptachandra@gmail.com) · Adapted from [GitHub Profile Alive by Yadavbalbir](https://github.com/Yadavbalbir/sudoengineer-resources/tree/main/github-profile)
