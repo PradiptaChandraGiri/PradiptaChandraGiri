@@ -1,27 +1,44 @@
-<img src="assets/pradipta.svg" width="100%" alt="Pradipta Chandra Giri · Computer Science and Engineering · Machine learning and full-stack development">
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Pradipta Chandra Giri. CSE student / AI &amp; machine learning / Full-stack development.">
+</p>
 
-I’m a computer science student in India building web apps and machine learning tools for student support.
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="I build software for students. I explore patterns in student data. I work with Python and TypeScript on projects like SAHARA. I’m interested in how student support teams can use data to reach out earlier. Right now: studying machine learning, cloud computing and web development.">
+</p>
 
-[LinkedIn](https://linkedin.com/in/pradipta-chandra-giri-035b88340) · [Email](mailto:giripradiptachandra@gmail.com) · Google Gemini Student Ambassador
+<p align="center">
+  <a href="https://linkedin.com/in/pradipta-chandra-giri-035b88340"><img src="assets/link-1.svg" width="32%" alt="LinkedIn Pradipta Chandra Giri"></a>
+  <a href="https://instagram.com/itz_pradipta_2007"><img src="assets/link-2.svg" width="32%" alt="Instagram @itz_pradipta_2007"></a>
+  <a href="https://youtube.com/@mymusiclife892"><img src="assets/link-3.svg" width="32%" alt="YouTube @mymusiclife892"></a>
+</p>
 
-## Selected projects
+<!-- dashboard -->
 
-<a href="https://github.com/PradiptaChandraGiri/SAHARA"><img src="assets/work-1.svg" width="100%" alt="SAHARA — Students check in online or via WhatsApp. Counselors track follow-ups in one dashboard. React   /   TypeScript   /   FastAPI"></a>
+<img src="dashboard/ranking.svg" width="100%" alt="Most pushed repositories by recorded pushes: love-calculator (87), SAHARA (75), Notes-Link-Saver-Website (15)">
 
-<a href="https://github.com/PradiptaChandraGiri/anxiety-level-prediction-ml"><img src="assets/work-2.svg" width="100%" alt="Student Anxiety Prediction — I compared three regression models using sleep, study time and other student data. Python   /   Random forest   /   NIT Rourkela"></a>
+<img src="dashboard/pushed_at.svg" width="49%" alt="Recently pushed: SAHARA, anxiety-level-prediction-ml, priv"> <img src="dashboard/created_at.svg" width="49%" alt="Newest projects: SAHARA, anxiety-level-prediction-ml, priv">
 
-<a href="https://github.com/PradiptaChandraGiri/study_tracker"><img src="assets/work-3.svg" width="100%" alt="Smart Study Tracker — I built a weekly view of study sessions to see how much time I spent on each subject. Python   /   Flask   /   JSON"></a>
+<img src="assets/header-work.svg" width="100%" alt="Featured projects">
 
-## GitHub activity
+<a href="https://github.com/PradiptaChandraGiri/SAHARA"><img src="dashboard/project-0.svg" width="49%" alt="SAHARA — Student check-ins via web and WhatsApp with a counselor dashboard."></a> <a href="https://github.com/PradiptaChandraGiri/anxiety-level-prediction-ml"><img src="dashboard/project-1.svg" width="49%" alt="anxiety-level-prediction-ml — Comparing regression models for student anxiety scores at NIT Rourkela."></a>
 
-<img src="profile/city-3d.svg" width="100%" alt="My contributions over the past year, with commit, pull request and language statistics">
+<a href="https://github.com/PradiptaChandraGiri/study_tracker"><img src="dashboard/project-2.svg" width="49%" alt="study_tracker — Track study time by subject and compare weekly totals."></a> <a href="https://github.com/PradiptaChandraGiri/Notes-Link-Saver-Website"><img src="dashboard/project-3.svg" width="49%" alt="Notes-Link-Saver-Website — Save study links by subject and search notes in a progressive web app."></a>
 
-<details>
-<summary>Animated contribution calendar</summary>
+[Browse all repositories](https://github.com/PradiptaChandraGiri?tab=repositories)
 
-<img src="profile/fish.svg" width="100%" alt="A fish collects dots on days without contributions">
+<!-- /dashboard -->
 
-</details>
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: py, cpp, ts, js, react, nodejs, html, css, git, github">
+</p>
+
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="PradiptaChandraGiri's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
+
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of PradiptaChandraGiri's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>
 
 <details>
 <summary>More links, tools, metrics and contribution snake</summary>
@@ -122,3 +139,5 @@ I’m a computer science student in India building web apps and machine learning
 <p align="center"><i>⭐️ From <a href="https://github.com/PradiptaChandraGiri">PradiptaChandraGiri</a> — thanks for stopping by!</i></p>
 
 </details>
+
+[Email me](mailto:giripradiptachandra@gmail.com)
