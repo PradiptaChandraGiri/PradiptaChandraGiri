@@ -1,32 +1,40 @@
-<h1 align="center">Hi 👋, I'm Pradipta Chandra Giri</h1>
-<h3 align="center">A passionate CSE Student | AI/ML Enthusiast | Data Science & Full-Stack Developer from India 🇮🇳</h3>
-
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=AI+%2F+ML+Enthusiast;Full-Stack+Developer;Open-Source+Contributor;Google+Gemini+Student+Ambassador;Always+Learning+%2C+Always+Building" alt="Typing SVG" />
-  </a>
+  <img src="assets/hero.svg" width="100%" alt="Pradipta Chandra Giri. CSE student / AI &amp; machine learning / Full-stack development.">
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=PradiptaChandraGiri&label=Profile%20Views&color=2E9EF7&style=flat" alt="Profile views" />
-  <a href="https://linkedin.com/in/pradipta-chandra-giri-035b88340"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin" /></a>
-  <a href="mailto:giripradiptachandra@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-red?style=flat&logo=gmail" /></a>
+  <img src="assets/about.svg" width="100%" alt="I build software for students. I explore patterns in student data. I work with Python and TypeScript on projects like SAHARA. I’m interested in how student support teams can use data to reach out earlier. Right now: studying machine learning, cloud computing and web development.">
 </p>
 
----
+<p align="center">
+  <a href="https://linkedin.com/in/pradipta-chandra-giri-035b88340"><img src="assets/link-1.svg" width="32%" alt="LinkedIn Pradipta Chandra Giri"></a>
+  <a href="https://instagram.com/itz_pradipta_2007"><img src="assets/link-2.svg" width="32%" alt="Instagram @itz_pradipta_2007"></a>
+  <a href="https://youtube.com/@mymusiclife892"><img src="assets/link-3.svg" width="32%" alt="YouTube @mymusiclife892"></a>
+</p>
 
-### 💫 About Me
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
 
-- 🔭 **Currently working on:** AI/ML projects, student-focused applications, and real-world software solutions
-- 🌱 **Currently learning:** Machine Learning, Data Science, Full-Stack Development, and Cloud Technologies
-- 👯 **Looking to collaborate on:** AI/ML, Data Science, Open Source, and innovative software projects
-- 🤔 **Looking for help with:** Building scalable applications and solving real-world problems using technology
-- 💬 **Ask me about:** Python, C++, Machine Learning, Data Science, Git/GitHub, and Web Development
-- 📫 **Reach me at:** [giripradiptachandra@gmail.com](mailto:giripradiptachandra@gmail.com)
-- 🏅 **Google Gemini Student Ambassador**
-- ⚡ **Fun fact:** I love turning ideas into projects and learning something new with every build 🚀
+<p align="center">
+  <a href="https://github.com/PradiptaChandraGiri/SAHARA"><img src="assets/project-1.svg" width="49%" alt="SAHARA: A student support app with risk assessments and a counselor dashboard."></a>
+  <a href="https://github.com/PradiptaChandraGiri/anxiety-level-prediction-ml"><img src="assets/project-2.svg" width="49%" alt="anxiety-level-prediction-ml: Explores links between student habits and anxiety scores."></a>
+</p>
 
----
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: py, cpp, ts, js, react, nodejs, html, css, git, github">
+</p>
+
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="PradiptaChandraGiri's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
+
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of PradiptaChandraGiri's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>
+
+<details>
+<summary>More links, tools, metrics and contribution snake</summary>
 
 ### 🌐 Connect With Me
 
@@ -122,3 +130,7 @@
 ---
 
 <p align="center"><i>⭐️ From <a href="https://github.com/PradiptaChandraGiri">PradiptaChandraGiri</a> — thanks for stopping by!</i></p>
+
+</details>
+
+[Email me](mailto:giripradiptachandra@gmail.com) · Adapted from [GitHub Profile Alive by Yadavbalbir](https://github.com/Yadavbalbir/sudoengineer-resources/tree/main/github-profile)

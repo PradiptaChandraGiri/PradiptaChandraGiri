@@ -1,0 +1,12 @@
+{
+"username":"PradiptaChandraGiri","name":"Pradipta Chandra Giri","accent":"#65f5ce",
+"roles":["CSE student","AI & machine learning","Full-stack development"],
+"chips":["India","Google Gemini Student Ambassador"],
+"headlines":["I build software for students.","I explore patterns in student data."],
+"about":"I work with Python and TypeScript on projects like SAHARA. I’m interested in how student support teams can use data to reach out earlier.",
+"now":"studying machine learning, cloud computing and web development.",
+"links":[{"kind":"linkedin","label":"LinkedIn","handle":"Pradipta Chandra Giri","url":"https://linkedin.com/in/pradipta-chandra-giri-035b88340"},{"kind":"instagram","label":"Instagram","handle":"@itz_pradipta_2007","url":"https://instagram.com/itz_pradipta_2007"},{"kind":"youtube","label":"YouTube","handle":"@mymusiclife892","url":"https://youtube.com/@mymusiclife892"}],
+"projects":[{"repo":"SAHARA","description":"A student support app with risk assessments and a counselor dashboard.","language":"TypeScript","language_color":"#3178c6"},{"repo":"anxiety-level-prediction-ml","description":"Explores links between student habits and anxiety scores.","language":"Jupyter Notebook","language_color":"#DA5B0B"}],
+"work_subtitle":"student support and machine learning",
+"tools":["py","cpp","ts","js","react","nodejs","html","css","git","github"]
+}
