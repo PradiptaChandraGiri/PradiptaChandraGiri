@@ -90,7 +90,7 @@ def summary(r, cache):
                             {'role':'user','content':source}]})
             s = ' '.join(result['choices'][0]['message']['content'].split())
             if len(s)>88:
-                s = textwrap.shorten(s, width=87, placeholder='…')
+                s = textwrap.shorten(s, width=87, placeholder='...')
             if not 12 <= len(s) <= 88 or re.search(r'http|[<>@#*]',s):
                 print('::warning::Summary failed format check', name)
                 return default
