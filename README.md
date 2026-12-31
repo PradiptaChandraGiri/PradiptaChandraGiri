@@ -20,7 +20,7 @@
 
 <img src="assets/header-work.svg" width="100%" alt="Featured projects">
 
-<a href="https://github.com/PradiptaChandraGiri/campusbazaar-showcase"><img src="dashboard/project-0.svg" width="49%" alt="campusbazaar-showcase — Software project"></a> <a href="https://github.com/PradiptaChandraGiri/SAHARA"><img src="dashboard/project-1.svg" width="49%" alt="SAHARA — Student check-ins via web and WhatsApp with a counselor dashboard."></a>
+<a href="https://github.com/PradiptaChandraGiri/campusbazaar-showcase"><img src="dashboard/project-0.svg" width="49%" alt="campusbazaar-showcase — A campus marketplace with student listings, pickup coordination and UPI checkout."></a> <a href="https://github.com/PradiptaChandraGiri/SAHARA"><img src="dashboard/project-1.svg" width="49%" alt="SAHARA — Student check-ins via web and WhatsApp with a counselor dashboard."></a>
 
 <a href="https://github.com/PradiptaChandraGiri/anxiety-level-prediction-ml"><img src="dashboard/project-2.svg" width="49%" alt="anxiety-level-prediction-ml — Comparing regression models for student anxiety scores at NIT Rourkela."></a> <a href="https://github.com/PradiptaChandraGiri/study_tracker"><img src="dashboard/project-3.svg" width="49%" alt="study_tracker — Study tracker app allows users to track their studies and productivity."></a>
 

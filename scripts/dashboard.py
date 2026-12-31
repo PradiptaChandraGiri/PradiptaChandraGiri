@@ -64,6 +64,8 @@ def model():
 
 def summary(r, cache):
     name = r['name']
+    if name == 'campusbazaar-showcase':
+        return 'A campus marketplace with student listings, pickup coordination and UPI checkout.'
     fallback = {'SAHARA':'Student check-ins via web and WhatsApp with a counselor dashboard.',
         'anxiety-level-prediction-ml':'Comparing regression models for student anxiety scores at NIT Rourkela.',
         'Notes-Link-Saver-Website':'Save study links by subject and search notes in a progressive web app.',
@@ -119,6 +121,18 @@ def short(s,n):
     return s if len(s)<=n else s[:n-1]+'…'
 
 
+def project_card(i, r, s):
+    name = r['name']
+    c = COLORS[i%3]
+    title = {'campusbazaar-showcase':'CampusBazaar','anxiety-level-prediction-ml':'Student Anxiety Prediction','study_tracker':'Smart Study Tracker','Notes-Link-Saver-Website':'Daily Notes Link Saver'}.get(name,name)
+    body = label(24,42,short(title,29),24,weight=700)
+    lines = textwrap.wrap(s,39,max_lines=3,placeholder='…')
+    for j,line in enumerate(lines):
+        body += label(24,80+j*24,line,19,'#d0d6ed')
+    body += label(24,171,'Engineering showcase' if name == 'campusbazaar-showcase' else (r['language'] or 'Repository'),17,c,700)+label(320,171,'View repo ↗',17,c,700)
+    panel(f'project-{i}',470,196,body,c)
+
+
 def render(items):
     if not items:
         raise ValueError('No eligible projects')
@@ -152,16 +166,9 @@ def render(items):
     cards = []
     md.append('<img src="assets/header-work.svg" width="100%" alt="Featured projects">')
     for i,r in enumerate(chosen):
-        c = COLORS[i%3]
         name = r['name']
-        title = {'anxiety-level-prediction-ml':'Student Anxiety Prediction','study_tracker':'Smart Study Tracker','Notes-Link-Saver-Website':'Daily Notes Link Saver'}.get(name,name)
         s = summary(r,cache)
-        body = label(24,42,short(title,29),24,weight=700)
-        lines = textwrap.wrap(s,39,max_lines=3,placeholder='…')
-        for j,line in enumerate(lines):
-            body += label(24,80+j*24,line,19,'#d0d6ed')
-        body += label(24,171,r['language'] or 'Repository',17,c,700)+label(320,171,'View repo ↗',17,c,700)
-        panel(f'project-{i}',470,196,body,c)
+        project_card(i, r, s)
         cards.append(f'<a href="{r["html_url"]}"><img src="dashboard/project-{i}.svg" width="49%" alt="{name} — {escape(s)}"></a>')
     path.write_text(json.dumps(cache,indent=2,sort_keys=True))
     print('AI summaries cached:',len(cache))
