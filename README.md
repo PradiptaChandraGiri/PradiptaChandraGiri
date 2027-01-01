@@ -14,7 +14,7 @@
 
 <!-- dashboard -->
 
-<img src="dashboard/ranking.svg" width="100%" alt="Most pushed repositories by recorded pushes: love-calculator (87), SAHARA (78), Notes-Link-Saver-Website (15)">
+<img src="dashboard/ranking.svg" width="100%" alt="Most pushed repositories by recorded pushes: love-calculator (87), SAHARA (78), campusbazaar-showcase (15)">
 
 <img src="dashboard/pushed_at.svg" width="49%" alt="Recently pushed: campusbazaar-showcase, SAHARA-Bloom, SAHARA"> <img src="dashboard/created_at.svg" width="49%" alt="Newest projects: campusbazaar-showcase, SAHARA-Bloom, SAHARA">
 
