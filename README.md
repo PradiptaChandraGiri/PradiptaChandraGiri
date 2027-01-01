@@ -16,13 +16,13 @@
 
 <img src="dashboard/ranking.svg" width="100%" alt="Most pushed repositories by recorded pushes: love-calculator (87), SAHARA (78), campusbazaar-showcase (15)">
 
-<img src="dashboard/pushed_at.svg" width="49%" alt="Recently pushed: campusbazaar-showcase, SAHARA-Bloom, SAHARA"> <img src="dashboard/created_at.svg" width="49%" alt="Newest projects: campusbazaar-showcase, SAHARA-Bloom, SAHARA">
+<img src="dashboard/pushed_at.svg" width="49%" alt="Recently pushed: SAHARA-Bloom, campusbazaar-showcase, SAHARA"> <img src="dashboard/created_at.svg" width="49%" alt="Newest projects: campusbazaar-showcase, SAHARA-Bloom, SAHARA">
 
 <img src="assets/header-work.svg" width="100%" alt="Featured projects">
 
-<a href="https://github.com/PradiptaChandraGiri/campusbazaar-showcase"><img src="dashboard/project-0.svg" width="49%" alt="campusbazaar-showcase — Software project"></a> <a href="https://github.com/PradiptaChandraGiri/SAHARA"><img src="dashboard/project-1.svg" width="49%" alt="SAHARA — Student check-ins via web and WhatsApp with a counselor dashboard."></a>
+<a href="https://github.com/PradiptaChandraGiri/SAHARA-Bloom"><img src="dashboard/project-0.svg" width="49%" alt="SAHARA-Bloom — A session-only student wellbeing journal and study planner, adapted from SAHARA."></a> <a href="https://github.com/PradiptaChandraGiri/campusbazaar-showcase"><img src="dashboard/project-1.svg" width="49%" alt="campusbazaar-showcase — Software project"></a>
 
-<a href="https://github.com/PradiptaChandraGiri/anxiety-level-prediction-ml"><img src="dashboard/project-2.svg" width="49%" alt="anxiety-level-prediction-ml — Comparing regression models for student anxiety scores at NIT Rourkela."></a> <a href="https://github.com/PradiptaChandraGiri/study_tracker"><img src="dashboard/project-3.svg" width="49%" alt="study_tracker — Study tracker app allows users to track their studies and productivity."></a>
+<a href="https://github.com/PradiptaChandraGiri/SAHARA"><img src="dashboard/project-2.svg" width="49%" alt="SAHARA — Student check-ins via web and WhatsApp with a counselor dashboard."></a> <a href="https://github.com/PradiptaChandraGiri/anxiety-level-prediction-ml"><img src="dashboard/project-3.svg" width="49%" alt="anxiety-level-prediction-ml — Comparing regression models for student anxiety scores at NIT Rourkela."></a>
 
 [Browse all repositories](https://github.com/PradiptaChandraGiri?tab=repositories)
 
