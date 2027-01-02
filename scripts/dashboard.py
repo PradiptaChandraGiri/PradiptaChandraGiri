@@ -2,7 +2,7 @@ from pathlib import Path
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError
 from html import escape
-from datetime import date
+from datetime import date, datetime, timezone
 import json, os, re, textwrap, hashlib, base64
 
 USER = 'PradiptaChandraGiri'
@@ -126,6 +126,15 @@ def render(items):
     recent = sorted(items,key=lambda r:r['pushed_at'],reverse=True)
     newest = sorted(items,key=lambda r:r['created_at'],reverse=True)
     top = sorted(recent,key=lambda r:-r['pushes'])[:3]
+    snapshot = OUT / 'activity.json'
+    rows = [{k: r.get(k) for k in ('name','pushed_at','created_at','pushes','language','description',
+                                    'forks_count','stargazers_count')} for r in recent]
+    previous = json.loads(snapshot.read_text()) if snapshot.exists() else {}
+    if previous.get('projects') != rows:
+        previous = {'asOf':datetime.now(timezone.utc).isoformat(), 'projects':rows}
+        snapshot.write_text(json.dumps(previous, indent=2))
+    stamp = previous['asOf'][:16].replace('T',' ')
+    live = f'https://{USER.lower()}.github.io/{USER}/live/'
     body = label(30,42,'~/project-dashboard',22,COLORS[0],700)
     body += label(595,42,f'{len(items)} projects   /   {sum(r["pushes"] for r in items)} recorded pushes',18,'#c2cbea')
     body += label(30,92,'Most pushed',29,weight=700)
@@ -135,8 +144,11 @@ def render(items):
         body += label(30,y,short(r['name'],30),21)
         body += f'<rect x="442" y="{y-13}" width="385" height="12" rx="6" fill="#293052"/><rect x="442" y="{y-13}" width="{width}" height="12" rx="6" fill="{COLORS[i]}"><animate attributeName="width" from="0" to="{width}" dur=".9s"/></rect>'
         body += label(850,y,r['pushes'],22,COLORS[i],700)
-    panel('ranking',960,266,body,COLORS[0])
+    body += label(30,277,'Snapshot · '+stamp+' UTC',17,'#abbadd')
+    body += label(617,277,'Open interactive dashboard ↗',19,COLORS[0],700)
+    panel('ranking',960,300,body,COLORS[0])
     md = ['<img src="dashboard/ranking.svg" width="100%" alt="Most pushed repositories by recorded pushes: '+', '.join(f'{r["name"]} ({r["pushes"]})' for r in top)+'">']
+    md[0] = f'<a href="{live}">{md[0]}</a>'
     for tag,rows,field,c in [('Recently pushed',recent,'pushed_at',COLORS[0]),('Newest projects',newest,'created_at',COLORS[1])]:
         body = label(24,40,tag,25,c,700)
         for i,r in enumerate(rows[:3]):
@@ -144,13 +156,13 @@ def render(items):
             body += label(344,85+41*i,date.fromisoformat(r[field][:10]).strftime('%d %b %y'),17,'#bcc7eb')
         panel(field,470,196,body,c)
     md.append('<img src="dashboard/pushed_at.svg" width="49%" alt="Recently pushed: '+', '.join(r['name'] for r in recent[:3])+'"> <img src="dashboard/created_at.svg" width="49%" alt="Newest projects: '+', '.join(r['name'] for r in newest[:3])+'">')
+    md[-1] = f'<a href="{live}#recent">{md[-1]}</a>'
+    md.append(f'[Explore all projects and refresh data ↗]({live})')
     path = OUT/'summaries.json'
     cache = json.loads(path.read_text()) if path.exists() else {}
-    featured = [r for r in recent if r['name'] in ('SAHARA', 'anxiety-level-prediction-ml',
-                'study_tracker', 'Notes-Link-Saver-Website')]
-    chosen = list({r['name']:r for r in [recent[0], newest[0], *featured, *top, *recent]}.values())[:4]
+    chosen = list({r['name']:r for r in [recent[0], newest[0], *recent]}.values())[:4]
     cards = []
-    md.append('<img src="assets/header-work.svg" width="100%" alt="Featured projects">')
+    md.append('### Latest projects')
     for i,r in enumerate(chosen):
         c = COLORS[i%3]
         name = r['name']

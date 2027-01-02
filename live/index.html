@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Project activity · Pradipta Chandra Giri</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 12% 0,#202056,transparent 470px),#080d1b;color:#f3f6ff;font:16px/1.5 system-ui,sans-serif;color-scheme:dark}
+main{max-width:1060px;margin:auto;padding:32px 24px}header,section,.row,.controls,.stats,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}
+a{color:#73ebd7;text-decoration:none}a:hover{text-decoration:underline}button,input,select{font:inherit;color:inherit;background:#172139;border:1px solid #364563;min-height:46px;border-radius:13px;padding:8px 16px;max-width:100%}
+button,select{cursor:pointer;touch-action:manipulation}button:hover,button:focus-visible{background:#213456}button:active{transform:scale(.98)}:focus-visible{outline:3px solid #65f5ce;outline-offset:2px}
+h1{font-size:clamp(32px,5vw,54px);letter-spacing:-.045em;line-height:1.05;margin:12px 0}h2{font-size:21px;letter-spacing:-.02em;margin:0}p{margin:8px 0}small,#status,footer{color:#afbfda;font-size:14px}header{margin:34px 0 24px}nav{font-weight:600;font-size:15px}
+.tag{color:#69f5d2;font:600 13px monospace;letter-spacing:.08em}#refresh{background:#71f2d4;color:#082121;font-weight:650;border:none}button:disabled{opacity:.65}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-bottom:16px}.stats div,article,aside{border:1px solid #273653;background:#10182c;border-radius:20px;padding:21px}.stats b{display:block;font-size:30px;font-variant-numeric:tabular-nums}.stats div:first-child{background:linear-gradient(130deg,#154147,#101b36)}
+article{background:linear-gradient(125deg,#141e39,#0c1427);margin-bottom:16px;padding:24px}.grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:20px}
+aside{align-self:start;background:radial-gradient(ellipse at top right,#234655,transparent 70%),#111b32;overflow-wrap:anywhere}aside h2{margin-top:10px;font-size:24px}aside p{font-size:15px;color:#cbd6eb}aside a{display:inline-block;padding:11px 0}
+#bars{margin-top:10px}.bar{display:block;width:100%;padding:10px;text-align:left;min-height:60px;background:none;border:1px solid transparent;transition:background .2s,transform .16s}.bar[aria-pressed=true]{background:#223156;border-color:#485e87}.row{flex-wrap:nowrap;font-size:15px;font-weight:600}.row span{overflow-wrap:anywhere}
+.track{height:10px;background:#293655;border-radius:9px;margin-top:8px}.track div{height:100%;border-radius:inherit;background:linear-gradient(90deg,#797bff,#56e6df);animation:grow .42s ease-out;transform-origin:left}.bar[aria-pressed=true] .track div{background:#6af4ce;box-shadow:0 0 16px #61f3d037}
+@keyframes grow{from{transform:scaleX(.8)}}dl{font-size:14px;display:grid;grid-template-columns:auto 1fr;gap:10px}dt{color:#acbbd6}dd{margin:0;text-align:right}
+.controls{justify-content:start;margin:18px 0}input{flex:1;min-width:155px}.repo{display:grid;grid-template-columns:1fr auto;gap:5px;padding:15px 0;border-top:1px solid #293550;overflow-wrap:anywhere}.repo a{font-weight:650}.repo small:last-child{grid-column:1/-1}
+footer{padding:4px 0 30px}#more{margin-top:12px}section{margin-bottom:14px}
+@media(max-width:720px){main{padding:18px 14px}.stats{grid-template-columns:1fr 1fr;gap:9px}.grid{grid-template-columns:1fr;gap:14px}.stats div,article,aside{padding:15px}header{margin:26px 0 16px}.repo{grid-template-columns:1fr}.controls>*{width:100%}.stats b{font-size:26px}#bars{max-height:310px;overflow:auto}nav{font-size:13px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+<main>
+<nav><a href="https://github.com/PradiptaChandraGiri">← Pradipta Chandra Giri</a><a href="#recent">All projects ↓</a></nav>
+<header><div><div class="tag">GITHUB / PUBLIC PROJECTS</div><h1>Project activity</h1><p id="status" role="status">Connecting to GitHub…</p></div><button id="refresh">↻ Refresh</button></header>
+<div class="stats" id="stats"></div>
+<article>
+<section><h2>Repository rankings</h2><select id="metric" aria-label="Rank repositories by"><option value="pushes">Recorded pushes</option><option value="stargazers_count">Stars</option><option value="forks_count">Forks</option></select></section>
+<div class="grid"><div><small>Tap a bar to inspect a project.</small><div id="bars"></div><button id="more">Show all</button></div><aside id="info" aria-live="polite"></aside></div>
+</article>
+<article id="recent"><h2>Project directory</h2>
+<div class="controls"><input type="search" id="filter" aria-label="Search projects" placeholder="Search by name or language"><select id="sort" aria-label="Sort projects"><option value="pushed_at">Recently pushed</option><option value="created_at">Newest projects</option></select></div>
+<div id="list"></div></article>
+<footer>Public, non-empty original projects, excluding the profile, forks and archived or disabled repositories. Push counts include push and force-push events recorded by GitHub. Dates use your local time. This page checks for changes every five minutes while visible.</footer>
+</main>
+<script src="app.js"></script>
+</html>

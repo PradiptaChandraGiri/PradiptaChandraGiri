@@ -14,11 +14,13 @@
 
 <!-- dashboard -->
 
-<img src="dashboard/ranking.svg" width="100%" alt="Most pushed repositories by recorded pushes: love-calculator (87), SAHARA (78), campusbazaar-showcase (15)">
+<a href="https://pradiptachandragiri.github.io/PradiptaChandraGiri/live/"><img src="dashboard/ranking.svg" width="100%" alt="Most pushed repositories by recorded pushes: love-calculator (87), SAHARA (78), campusbazaar-showcase (15)"></a>
 
-<img src="dashboard/pushed_at.svg" width="49%" alt="Recently pushed: SAHARA-Bloom, campusbazaar-showcase, SAHARA"> <img src="dashboard/created_at.svg" width="49%" alt="Newest projects: campusbazaar-showcase, SAHARA-Bloom, SAHARA">
+<a href="https://pradiptachandragiri.github.io/PradiptaChandraGiri/live/#recent"><img src="dashboard/pushed_at.svg" width="49%" alt="Recently pushed: SAHARA-Bloom, campusbazaar-showcase, SAHARA"> <img src="dashboard/created_at.svg" width="49%" alt="Newest projects: campusbazaar-showcase, SAHARA-Bloom, SAHARA"></a>
 
-<img src="assets/header-work.svg" width="100%" alt="Featured projects">
+[Explore all projects and refresh data ↗](https://pradiptachandragiri.github.io/PradiptaChandraGiri/live/)
+
+### Latest projects
 
 <a href="https://github.com/PradiptaChandraGiri/SAHARA-Bloom"><img src="dashboard/project-0.svg" width="49%" alt="SAHARA-Bloom — A session-only student wellbeing journal and study planner, adapted from SAHARA."></a> <a href="https://github.com/PradiptaChandraGiri/campusbazaar-showcase"><img src="dashboard/project-1.svg" width="49%" alt="campusbazaar-showcase — Software project"></a>
 
@@ -33,11 +35,11 @@
 </p>
 
 <p align="center">
-  <img src="profile/city-3d.svg" width="100%" alt="PradiptaChandraGiri's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+  <img src="profile/city-3d.svg" width="100%" alt="PradiptaChandraGiri's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Scheduled hourly.">
 </p>
 
 <p align="center">
-  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of PradiptaChandraGiri's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of PradiptaChandraGiri's contribution graph and eats the food in them, while every day with contributions stays. Scheduled hourly.">
 </p>
 
 <details>

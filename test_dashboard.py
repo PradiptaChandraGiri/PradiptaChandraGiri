@@ -27,3 +27,14 @@ class SummaryTests(unittest.TestCase):
         model.reset_mock()
         self.assertEqual(dashboard.summary(repo, cache), text)
         model.assert_not_called()
+
+class DashboardRefreshTests(unittest.TestCase):
+    @patch.object(dashboard, "pages")
+    def test_public_projects_only(self, pages):
+        base = dict(private=False, archived=False, fork=False, disabled=False, size=1,
+                    name="active", full_name="owner/active")
+        rows = [base, dict(base, name=dashboard.USER), dict(base, size=0)]
+        rows += [dict(base, **{k: True}) for k in ("archived", "fork", "private", "disabled")]
+        pages.side_effect = [rows, [{"activity_type": k} for k in ("push", "force_push", "branch_creation")]]
+        self.assertEqual(dashboard.projects(), [dict(base, pushes=2)])
+        self.assertEqual(pages.call_count, 2)

@@ -2,7 +2,7 @@ name: Update profile city and fish
 
 on:
   schedule:
-    - cron: "30 0 * * *" # every day at 00:30 UTC
+    - cron: "13 * * * *"
   workflow_dispatch:
   push:
     paths: [".github/workflows/profile.yml", "scripts/**"]
@@ -30,5 +30,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile/*.svg
-          git commit -m "Update profile city and fish" || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -m "Update profile city and fish"
+          git pull --rebase origin main
           git push
